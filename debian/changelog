@@ -1,3 +1,9 @@
+cogl (1.16.2-1linaro2) trusty; urgency=medium
+
+  * Enable GL instead of GLES for ARM (freedreno)
+
+ -- Nicolas Dechesne <nicolas.dechesne@linaro.org>  Mon, 12 May 2014 14:05:47 +0000
+
 cogl (1.16.2-1) experimental; urgency=medium
 
   * New upstream release 1.16.2

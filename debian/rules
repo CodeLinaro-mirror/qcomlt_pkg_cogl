@@ -21,7 +21,7 @@ DEB_CONFIGURE_EXTRA_FLAGS += \
 	--enable-gl=yes
 
 ifeq ($(DEB_HOST_ARCH),$(findstring $(DEB_HOST_ARCH),armel armhf))
-        DEB_CONFIGURE_EXTRA_FLAGS += --with-default-driver=gles2
+        DEB_CONFIGURE_EXTRA_FLAGS += --with-default-driver=gl
 else
         DEB_CONFIGURE_EXTRA_FLAGS += --with-default-driver=gl
 endif
